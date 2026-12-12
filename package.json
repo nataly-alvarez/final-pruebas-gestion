@@ -1,0 +1,16 @@
+{
+  "name": "final-pruebas-gestion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pruebas de carrito de Toolshop con Playwright",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
