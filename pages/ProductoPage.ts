@@ -11,6 +11,10 @@ export class ProductoPage {
     await this.page.getByTestId('increase-quantity').click();
   }
 
+  async establecerCantidad(cantidad: number) {
+    await this.page.getByTestId('quantity').fill(String(cantidad));
+  }
+
   async agregarAlCarrito() {
     await this.page.getByTestId('add-to-cart').click();
   }
