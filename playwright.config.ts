@@ -1,4 +1,12 @@
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { loadEnvFile } from 'node:process';
 import { defineConfig, devices } from '@playwright/test';
+
+const archivoEnv = resolve(__dirname, '.env');
+if (existsSync(archivoEnv)) {
+  loadEnvFile(archivoEnv);
+}
 
 export default defineConfig({
   testDir: './tests',
